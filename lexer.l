@@ -46,7 +46,7 @@ STRING  \"(\\.|[^"\\])*\"
 "+"  { return PLUS; }
 "-"  { return SUB; }
 "*"  { return MUL; }
-"/"  { retunr DIV; }
+"/"  { return DIV; }
 
 "true"          { yylval.b_val = 1; return BOOL_LITERAL; }
 "false"         { yylval.b_val = 0; return BOOL_LITERAL; }
